@@ -1,7 +1,7 @@
 {
   "source_repository": "BaiMaGod/zhuanshouzhuo",
-  "source_sha": "8433c1d42abb62a49e7c5df10a2343970c1a0dc8",
+  "source_sha": "6db2c2747fa86a6b3ac388d9abce81530a8ad0c8",
   "release_mode": "full",
-  "requested_at": "2026-11-26",
-  "reason": "发布盘内多头扣与同步重建的魔法连心路线"
+  "requested_at": "2026-12-05",
+  "reason": "发布 PR #39 的正式关卡提示与旧存档恢复修复"
 }
