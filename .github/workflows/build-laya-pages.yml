@@ -30,7 +30,7 @@ jobs:
       source_sha: ${{ steps.source.outputs.sha }}
       verification_mode: ${{ steps.mode.outputs.verification_mode }}
       profiles: ${{ steps.mode.outputs.profiles }}
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
