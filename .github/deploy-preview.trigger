@@ -1,7 +1,7 @@
 {
   "source_repository": "BaiMaGod/zhuanshouzhuo",
-  "source_sha": "5175f7a6b4ddc097a85cb1b0e6179d00adfd7cbf",
+  "source_sha": "ff018a2811e9131b2a3c7c940d9df590c440c4fe",
   "release_mode": "full",
-  "requested_at": "2026-12-06",
-  "reason": "发布 PR #41 的计时关卡顶部布局修复"
+  "requested_at": "2026-12-09",
+  "reason": "发布 PR #42 的活动锁扣重绘优化"
 }
